@@ -492,7 +492,7 @@ inline ConVar cv_autovacate_keep_slots {
     .info = "How many slots the autovacate feature should keep for human players.",
     .bounded = true,
     .min = 1.0f,
-    .max = 8.0f,
+    .max = 32.0f,
   }
 };
 
